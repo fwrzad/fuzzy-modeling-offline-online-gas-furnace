@@ -85,7 +85,17 @@ Offline and online models are equally accurate on test data, but RLS needs 6 ins
 ![Rule centers](docs/images/C2.jpg)
 ![Test comparison](docs/images/C5.jpg)
 
+## Figures
+
+All 59 figures of the project (downscaled JPEG copies; running `save_figures.py` regenerates them at 300 dpi):
+
+* [Part A figures (18)](docs/figures/part_a)
+* [Part B figures (24)](docs/figures/part_b)
+* [Part C figures (17)](docs/figures/part_c)
+
 ## Reports
+
+If GitHub's PDF preview does not load in your browser, use the download button on the file page.
 
 * [Part A report](docs/Report_Part_A_Offline_Gradient_Descent.pdf)
 * [Part B report](docs/Report_Part_B_Online_RLS.pdf)
