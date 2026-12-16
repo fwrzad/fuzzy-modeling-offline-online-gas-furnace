@@ -1,6 +1,6 @@
 __pycache__/
 *.pyc
-figures/
+/part_*/figures/
 .vscode/
 .idea/
 .DS_Store
